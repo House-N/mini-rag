@@ -1,0 +1,9 @@
+# 核心依赖（已验证 Python 3.13 可用）
+numpy>=1.26
+jieba>=0.42
+
+# LangGraph 编排 + OpenAI 兼容 API 客户端（DeepSeek 走此通道）
+langgraph>=1.0
+langchain-core>=1.0
+langchain-openai>=1.0
+openai>=1.0

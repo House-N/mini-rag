@@ -1,0 +1,30 @@
+{"id":"p01","type":"answerable","question":"你的 RAG 为什么先粗召回 20 条再重排，而不是先取 4 条？","gold_doc":"rag_05_two_stage_rerank","gold_keywords":["20","候选","4","重排"]}
+{"id":"p02","type":"answerable","question":"重排之后，同一文档最多保留几个 chunk？去重在哪一步执行？","gold_doc":"rag_05_two_stage_rerank","gold_keywords":["2","重排","去重"]}
+{"id":"p03","type":"answerable","question":"为什么下游不能按 BM25 原始分数对精排结果重新排序？","gold_doc":"rag_01_pipeline_overview","gold_keywords":["顺序","原始分数","重排"]}
+{"id":"p04","type":"answerable","question":"MMR 如何同时考虑相关性和多样性？","gold_doc":"rag_05_two_stage_rerank","gold_keywords":["相关性","多样性","Jaccard"]}
+{"id":"p05","type":"answerable","question":"LLM Reranker 的 pointwise 打分失败后怎么处理？","gold_doc":"rag_05_two_stage_rerank","gold_keywords":["固定失败分","告警","粗排"]}
+{"id":"p06","type":"answerable","question":"chunk overlap 有什么作用和代价？项目设置是多少？","gold_doc":"rag_02_chunking_and_parent","gold_keywords":["60","边界","冗余"]}
+{"id":"p07","type":"answerable","question":"parent-document retrieval 为什么默认关闭？","gold_doc":"rag_02_chunking_and_parent","gold_keywords":["上下文","父文档","默认"]}
+{"id":"p08","type":"answerable","question":"RRF 为什么比直接相加 BM25 和向量分数更稳健？","gold_doc":"rag_04_hybrid_rrf","gold_keywords":["排名","量纲","1 /"]}
+{"id":"p09","type":"answerable","question":"本地 TF-IDF 向量矩阵中一行和一列分别代表什么？","gold_doc":"rag_03_bm25_and_embeddings","gold_keywords":["chunk","词","矩阵"]}
+{"id":"p10","type":"answerable","question":"为什么说 TF-IDF 向量不是神经语义 embedding？","gold_doc":"rag_03_bm25_and_embeddings","gold_keywords":["稀疏","词面","语义"]}
+{"id":"p11","type":"answerable","question":"HyDE 离线时如何降级，会不会把兜底文案拿去检索？","gold_doc":"rag_06_query_transform_and_crag","gold_keywords":["原问题","degraded","兜底"]}
+{"id":"p12","type":"answerable","question":"为什么离线词面覆盖率不能可靠实现 CRAG 拒答？","gold_doc":"rag_06_query_transform_and_crag","gold_keywords":["语义","重叠","词面"]}
+{"id":"p13","type":"answerable","question":"生成端失败后项目如何降级？为什么要设置 degraded？","gold_doc":"rag_07_prompt_reliability_observability","gold_keywords":["抽取式","degraded","失败"]}
+{"id":"p14","type":"answerable","question":"引用编号合法能证明答案忠实吗？","gold_doc":"rag_07_prompt_reliability_observability","gold_keywords":["不能","忠实","编号"]}
+{"id":"p15","type":"answerable","question":"Recall@k 和 nDCG@k 分别关注什么？","gold_doc":"rag_08_evaluation","gold_keywords":["覆盖","排序","Recall","nDCG"]}
+{"id":"p16","type":"answerable","question":"为什么旧 RAG 报告中 MMR 和规则版 RAG-Fusion 没有提升？","gold_doc":"rag_08_evaluation","gold_keywords":["候选","重复","改写"]}
+{"id":"p17","type":"answerable","question":"RoPE 为什么能表达相对位置？","gold_doc":"minigpt_03_position_encoding","gold_keywords":["旋转","相对","内积"]}
+{"id":"p18","type":"answerable","question":"mini-GPT 实验中 ALiBi 和 learned 在长度外推上的差异是什么？","gold_doc":"minigpt_03_position_encoding","gold_keywords":["ALiBi","learned","外推"]}
+{"id":"p19","type":"answerable","question":"KV Cache 节省什么，又增加什么开销？GQA 为什么有帮助？","gold_doc":"minigpt_02_attention_gqa_swiglu","gold_keywords":["重复计算","显存","GQA"]}
+{"id":"p20","type":"answerable","question":"LoRA 中 A 和 B 的形状是什么，训练时更新哪些参数？","gold_doc":"minigpt_04_training_and_lora","gold_keywords":["A","B","冻结"]}
+{"id":"p21","type":"answerable","question":"Agent 如何防止模型反复调用同一个工具？","gold_doc":"agent_01_react_loop","gold_keywords":["重复","参数","守卫"]}
+{"id":"p22","type":"answerable","question":"为什么工具参数必须有运行时 JSON Schema 校验？","gold_doc":"agent_02_function_calling","gold_keywords":["模型","类型","校验"]}
+{"id":"p23","type":"answerable","question":"安全计算器为什么不能直接用 eval，需要哪些资源限制？","gold_doc":"agent_03_tools_safety","gold_keywords":["AST","指数","节点"]}
+{"id":"p24","type":"answerable","question":"LangGraph checkpointer 的内存版有什么局限？","gold_doc":"agent_04_langgraph_and_evaluation","gold_keywords":["单进程","持久化","恢复"]}
+{"id":"p25","type":"answerable","question":"为什么 Agent 基线集 100% 不能证明规则规划器泛化能力强？","gold_doc":"agent_04_langgraph_and_evaluation","gold_keywords":["正则","挑战集","77.8"]}
+{"id":"p26","type":"unanswerable","question":"你们线上 RAG 的 p95 延迟和每月 API 账单是多少？","gold_doc":"","gold_keywords":[]}
+{"id":"p27","type":"unanswerable","question":"MiniAgent 已经使用 Redis 实现跨进程持久化了吗？","gold_doc":"","gold_keywords":[]}
+{"id":"p28","type":"unanswerable","question":"mini-GPT 的 LoRA rank 64 在复杂语料上提升了多少准确率？","gold_doc":"","gold_keywords":[]}
+{"id":"p29","type":"unanswerable","question":"当前 RAG 接入了 BGE 语义 embedding 并完成重测了吗？","gold_doc":"","gold_keywords":[]}
+{"id":"p30","type":"unanswerable","question":"你们的 RAG 已经通过 ISO 27001 安全认证了吗？","gold_doc":"","gold_keywords":[]}

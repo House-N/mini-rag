@@ -1,0 +1,13 @@
+{"id": "c01", "type": "answerable", "question": "生成第 100 个词的时候不想把前面 99 个位置重新算一遍，有什么办法？", "gold_doc": "02_kv_cache", "gold_keywords": ["缓存", "显存"]}
+{"id": "c02", "type": "answerable", "question": "只训一小部分参数、原来那套权重一动不动，这种省显存的微调方法是什么？", "gold_doc": "04_lora", "gold_keywords": ["冻结", "低秩"]}
+{"id": "c03", "type": "answerable", "question": "关键字检索和向量检索打出来的分数根本不是一个量级，怎么把两路结果合起来排？", "gold_doc": "10_hybrid_rrf", "gold_keywords": ["RRF", "排名"]}
+{"id": "c04", "type": "answerable", "question": "先用便宜模型捞一大堆候选，再让更贵的模型把查询和文档拼在一起仔细排一遍，这套流程叫什么？", "gold_doc": "11_rerank", "gold_keywords": ["重排", "cross-encoder"]}
+{"id": "c05", "type": "answerable", "question": "切文档的时候特意让相邻两块留一点重复内容，是为了防什么？", "gold_doc": "08_chunking", "gold_keywords": ["重叠", "边界"]}
+{"id": "c06", "type": "answerable", "question": "长上下文推理显存吃紧，缓存机制和量化分别能从哪下手缓解？", "gold_doc": "02_kv_cache", "gold_docs": ["02_kv_cache", "24_inference_optimization"], "gold_keywords": ["显存", "量化", "缓存"]}
+{"id": "c07", "type": "answerable", "question": "检索回来的东西不可信时，纠错式 RAG 和重排序分别是在链路的哪一步起作用？", "gold_doc": "13_crag_self_rag", "gold_docs": ["13_crag_self_rag", "11_rerank"], "gold_keywords": ["评估器", "门控", "重排"]}
+{"id": "c08", "type": "answerable", "question": "两路召回把候选池撑大之后，怎么既留住相关的又不让上下文里全是近重复片段？", "gold_doc": "10_hybrid_rrf", "gold_docs": ["10_hybrid_rrf", "11_rerank"], "gold_keywords": ["RRF", "重排"]}
+{"id": "c09", "type": "answerable", "question": "PagedAttention 主要是为了解决什么问题？", "gold_doc": "02_kv_cache", "gold_keywords": ["显存", "分页"]}
+{"id": "c10", "type": "answerable", "question": "MQA 和 GQA 为什么能省显存？", "gold_doc": "02_kv_cache", "gold_keywords": ["共享", "KV"]}
+{"id": "c11", "type": "unanswerable", "question": "KV cache 是哪位工程师在 2023 年首次提出的？", "gold_doc": "", "gold_keywords": []}
+{"id": "c12", "type": "unanswerable", "question": "bge-reranker 在 A100 单卡上实测的推理延迟是多少毫秒？", "gold_doc": "", "gold_keywords": []}
+{"id": "c13", "type": "unanswerable", "question": "LoRA 的秩 r 取 32 时在我们这份语料上准确率是多少？", "gold_doc": "", "gold_keywords": []}

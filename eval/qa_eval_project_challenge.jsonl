@@ -1,0 +1,15 @@
+{"id":"pc01","type":"answerable","question":"模型老是发一模一样的搜索请求，怎么从执行机制上制止？","gold_doc":"agent_01_react_loop","gold_keywords":["重复调用","参数","守卫"]}
+{"id":"pc02","type":"answerable","question":"我只有四个最终上下文位置，为什么排序时不能只看前四个候选？","gold_doc":"rag_05_two_stage_rerank","gold_keywords":["20","候选池","重排"]}
+{"id":"pc03","type":"answerable","question":"两个检索器一个返回几百分一个返回零点几，怎么融合比较公平？","gold_doc":"rag_04_hybrid_rrf","gold_keywords":["RRF","排名","量纲"]}
+{"id":"pc04","type":"answerable","question":"每块才四五百字，为什么还要留重叠？不怕浪费吗？","gold_doc":"rag_02_chunking_and_parent","gold_keywords":["边界","60","冗余"]}
+{"id":"pc05","type":"answerable","question":"短文本三种位置编码差不多，为什么一到长文本就分出高下了？","gold_doc":"minigpt_03_position_encoding","gold_keywords":["外推","ALiBi","RoPE"]}
+{"id":"pc06","type":"answerable","question":"模型生成了 [9]，但我只给了三段资料，这个引用检查能发现吗？","gold_doc":"rag_07_prompt_reliability_observability","gold_keywords":["越界","引用","校验"]}
+{"id":"pc07","type":"answerable","question":"我要训练少量适配参数，不想更新整个大模型，有什么做法？","gold_doc":"minigpt_04_training_and_lora","gold_keywords":["LoRA","低秩","A","B"]}
+{"id":"pc08","type":"answerable","question":"工具查到了资料但结果特别长，直接把全文塞给模型有什么风险？","gold_doc":"agent_03_tools_safety","gold_keywords":["截断","上下文","MAX_OBS_CHARS"]}
+{"id":"pc09","type":"answerable","question":"任务跑到一半进程挂了，怎样从图里的某个节点继续而不是全部重来？","gold_doc":"agent_04_langgraph_and_evaluation","gold_keywords":["checkpoint","恢复","状态"]}
+{"id":"pc10","type":"answerable","question":"为什么不能只看模型平均耗时来判断 Agent 方案哪个更省钱？","gold_doc":"agent_04_langgraph_and_evaluation","gold_keywords":["token","成本","用量"]}
+{"id":"pc11","type":"unanswerable","question":"把 chunk 从 450 字改成 900 字，线上准确率一定提升多少？","gold_doc":"","gold_keywords":[]}
+{"id":"pc12","type":"unanswerable","question":"你们客户的企业文档总共有多少 TB？","gold_doc":"","gold_keywords":[]}
+{"id":"pc13","type":"unanswerable","question":"DeepSeek 明年的模型价格会比现在便宜一半吗？","gold_doc":"","gold_keywords":[]}
+{"id":"pc14","type":"unanswerable","question":"你的 Agent 已经 autonomously 接管了公司生产环境并自主发布了吗？","gold_doc":"","gold_keywords":[]}
+{"id":"pc15","type":"unanswerable","question":"ALiBi 在千亿参数中文模型上一定比 RoPE 好吗？","gold_doc":"","gold_keywords":[]}

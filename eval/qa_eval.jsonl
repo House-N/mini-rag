@@ -1,0 +1,17 @@
+{"id": "q01", "type": "answerable", "question": "KV cache 为什么能加速生成？代价是什么？", "gold_doc": "02_kv_cache", "gold_keywords": ["缓存", "显存", "K"]}
+{"id": "q02", "type": "answerable", "question": "RoPE 的核心思想是什么？", "gold_doc": "03_position_encoding", "gold_keywords": ["旋转", "相对", "Q"]}
+{"id": "q03", "type": "answerable", "question": "LoRA 微调时为什么要冻结原始权重？", "gold_doc": "04_lora", "gold_keywords": ["冻结", "低秩"]}
+{"id": "q04", "type": "answerable", "question": "RAG 的标准流程分哪三步？", "gold_doc": "05_rag_basics", "gold_keywords": ["索引", "检索", "生成"]}
+{"id": "q05", "type": "answerable", "question": "BM25 的三个组成部分是什么？", "gold_doc": "07_bm25", "gold_keywords": ["IDF", "词频", "文档长度"]}
+{"id": "q06", "type": "answerable", "question": "怎样切分文档才能让 RAG 检索效果更好？", "gold_doc": "08_chunking", "gold_keywords": ["切分", "chunk", "重叠"]}
+{"id": "q07", "type": "answerable", "question": "HNSW 是什么？为什么工业界常用它做向量检索？", "gold_doc": "09_vector_db", "gold_keywords": ["图", "召回", "查询"]}
+{"id": "q08", "type": "answerable", "question": "混合检索为什么不用原始分数直接加权融合？RRF 是怎么解决的？", "gold_doc": "10_hybrid_rrf", "gold_keywords": ["RRF", "排名", "量纲"]}
+{"id": "q09", "type": "answerable", "question": "重排序为什么用 cross-encoder 而不是 bi-encoder？", "gold_doc": "11_rerank", "gold_keywords": ["交叉", "交互", "候选"]}
+{"id": "q10", "type": "answerable", "question": "HyDE 的原理是什么？它有什么代价？", "gold_doc": "12_query_transform", "gold_keywords": ["假设", "答案", "检索"]}
+{"id": "q11", "type": "answerable", "question": "CRAG 检索到不相关内容时会怎么处理？", "gold_doc": "13_crag_self_rag", "gold_keywords": ["门控", "拒答", "web"]}
+{"id": "q12", "type": "answerable", "question": "RAPTOR 是怎么做到兼顾细节和全局信息的？", "gold_doc": "14_raptor", "gold_keywords": ["聚类", "摘要", "树"]}
+{"id": "q13", "type": "answerable", "question": "ColBERT 的 MaxSim 是怎么计算的？为什么需要压缩存储？", "gold_doc": "15_colbert", "gold_keywords": ["token", "MaxSim", "存储"]}
+{"id": "q14", "type": "answerable", "question": "怎么评估一个 RAG 系统的检索质量？", "gold_doc": "18_rag_evaluation", "gold_keywords": ["recall", "MRR"]}
+{"id": "q15", "type": "unanswerable", "question": "PointLLM 是哪一年提出的？作者是谁？", "gold_doc": "", "gold_keywords": []}
+{"id": "q16", "type": "unanswerable", "question": "用 RAG 做视频生成该怎么搭建？", "gold_doc": "", "gold_keywords": []}
+{"id": "q17", "type": "unanswerable", "question": "DeepSeek-V3 的 API 定价是多少？", "gold_doc": "", "gold_keywords": []}
